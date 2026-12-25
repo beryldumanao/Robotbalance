@@ -12,7 +12,7 @@
 #define IN3 16
 #define IN4 17
 
-const char* ssid = "Balance Robot";
+const char* ssid = "Robot Balance";
 const char* password = "12345678";
 
 WebServer server(80);
